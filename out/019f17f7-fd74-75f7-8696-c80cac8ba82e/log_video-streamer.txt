@@ -1,0 +1,13 @@
+[Video Streamer] Starting Uvicorn on http://127.0.0.1:8001
+INFO:     Started server process [26701]
+INFO:     Waiting for application startup.
+[Video Streamer] Dora listener thread started.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:33934 - "GET /video/camera_wrist_left HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33938 - "GET /video/camera_ceiling HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33948 - "GET /video/camera_wrist_right HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44306 - "GET /video/camera_wrist_left HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44312 - "GET /video/camera_wrist_right HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44324 - "GET /video/camera_ceiling HTTP/1.1" 200 OK
+[Video Streamer] Received STOP signal.

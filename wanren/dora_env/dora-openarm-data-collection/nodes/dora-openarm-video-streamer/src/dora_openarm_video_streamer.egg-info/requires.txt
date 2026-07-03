@@ -1,0 +1,6 @@
+dora-rs>=0.3.9
+fastapi[standard]
+uvicorn
+opencv-python
+numpy
+pyarrow

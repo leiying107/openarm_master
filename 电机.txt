@@ -13,7 +13,7 @@ python3 /ros2_ws/can_infra/enable_openarm.py disable --can can_slot2_ch0 can_slo
 
 #python3 right_arm.py setzero #标零
 cd /ros2_ws_dxq/wanren/dora_env/teleop
-./run_record_local.sh #数采
+bash ./run_record_local.sh #数采
 
 python3 /ros2_ws/wanren/dora_env/text/test_leader_gravity_comp.py --gain 0.3 #重力补偿
 

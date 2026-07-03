@@ -1,0 +1,2 @@
+[console_scripts]
+dora-openarm-video-streamer = dora_openarm_video_streamer.main:main

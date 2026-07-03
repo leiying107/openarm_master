@@ -1,0 +1,9 @@
+[Video Streamer] Starting Uvicorn on http://127.0.0.1:8001
+{"timestamp":"2026-06-30T10:22:36.667539Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+INFO:     Started server process [33615]
+INFO:     Waiting for application startup.
+[Video Streamer] Dora listener thread started.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54086 - "GET / HTTP/1.1" 404 Not Found
+[Video Streamer] Received STOP signal.

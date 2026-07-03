@@ -1,0 +1,4 @@
+[Video Streamer] Starting Uvicorn on http://127.0.0.1:8001
+{"timestamp":"2026-06-30T10:47:13.410107Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+[Video Streamer] Dora listener thread started.
+[Video Streamer] Received STOP signal.

@@ -1,0 +1,3302 @@
+[Video Streamer] Starting Uvicorn on http://127.0.0.1:8001
+{"timestamp":"2026-06-30T10:45:28.709241Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+INFO:     Started server process [37645]
+INFO:     Waiting for application startup.
+[Video Streamer] Dora listener thread started.
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 5430
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 5430
+INFO:     Application startup complete.
+
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 5430
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 52164
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 52064
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 52208
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 52184
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 52159
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 52044
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 48812
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 47448
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98414
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 47677
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 46415
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98639
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 47720
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98585
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 46398
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 51731
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98301
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 50485
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 55796
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98300
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 54769
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 59185
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98485
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 58092
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 62881
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 61799
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98385
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 64152
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 63023
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98201
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 65406
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 64238
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98201
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 66818
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 65489
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98320
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 68097
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 66703
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98489
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 69168
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98463
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 67787
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 69394
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98320
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 68933
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 69552
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98469
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 69541
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 70038
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98477
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 70120
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 70120
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 70676
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98249
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 70454
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71119
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98283
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 70536
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71560
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98247
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 70693
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72107
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98276
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 70856
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72226
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98166
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 70969
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72622
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98257
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71128
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98194
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72846
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71249
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98352
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73036
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71212
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98226
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73243
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71483
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98179
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73504
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71583
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98293
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73418
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71608
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98284
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73575
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71714
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73721
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98245
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71893
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73690
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98148
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71975
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73809
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98305
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72133
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74033
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98117
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72130
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74024
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98061
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72208
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74130
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98236
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72298
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74036
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98089
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72446
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73967
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98454
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72400
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73968
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98243
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72403
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74163
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98159
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73022
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74074
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98327
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73002
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98339
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74007
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72954
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98202
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73979
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72890
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98352
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74134
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72801
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98343
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73969
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72767
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98389
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74102
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72444
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98301
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74099
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72573
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98223
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73915
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72421
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98367
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74146
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72481
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98427
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73928
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72456
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98309
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74009
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72766
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98326
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74150
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72431
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98363
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74010
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72407
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98313
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74117
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72577
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98424
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74139
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72518
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98429
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74098
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72583
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98419
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74096
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72711
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98532
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74091
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72472
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98410
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74108
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72532
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74099
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98439
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72506
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73999
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98429
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72614
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73944
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98631
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72543
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74029
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98513
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72651
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98639
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74188
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71981
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98564
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74192
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 72146
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98623
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74106
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71538
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98725
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73925
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71584
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98661
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74085
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71606
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98576
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74072
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71862
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74158
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98602
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71729
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98637
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74021
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71600
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98623
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74018
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71595
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98693
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74101
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71583
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98745
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73984
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71553
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98740
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73940
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71768
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98870
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73912
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71540
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98721
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73943
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71561
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98750
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73884
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71659
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73928
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98603
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71503
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73767
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98595
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71526
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73936
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98714
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71793
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73793
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98695
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71640
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73836
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98796
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71502
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73892
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98631
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71530
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73921
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98367
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71518
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73749
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98593
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71448
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73759
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98588
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71807
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98487
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73921
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71484
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98413
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73738
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71513
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73878
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98494
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71496
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73768
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98625
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71546
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73741
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98473
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71652
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73744
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98607
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71669
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98609
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73916
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71516
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98417
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73789
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71624
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98374
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73767
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71563
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73858
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98397
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71619
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73768
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98405
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71567
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73715
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98461
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71615
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73923
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98355
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71691
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73708
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98297
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71608
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73891
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98325
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71665
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73750
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98317
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71463
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73729
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98420
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71578
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73860
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98305
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71829
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73809
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98490
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71589
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73796
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98334
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71652
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73743
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98363
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71624
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73866
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98476
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71680
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73802
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98247
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71734
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73672
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97787
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71509
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73784
+INFO:     127.0.0.1:40802 - "GET / HTTP/1.1" 404 Not Found
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97960
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71619
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73791
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97952
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71668
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73811
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97831
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71619
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73640
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98012
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71614
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73874
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97721
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71576
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73852
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97808
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71685
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73889
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97791
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71600
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73733
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97634
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71544
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73765
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97788
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71534
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73741
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97748
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71669
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97753
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73814
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71498
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97858
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73768
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71709
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73914
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97831
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71617
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73736
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97855
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71686
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73743
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97834
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71505
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73774
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97881
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71693
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97859
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73769
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71478
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98008
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73786
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71761
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97746
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73863
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71602
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98056
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73828
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71575
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97762
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73809
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71682
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97887
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73794
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71570
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73895
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97976
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71560
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73975
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98006
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71586
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73892
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98004
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71554
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73811
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97974
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71572
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73890
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97907
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71563
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73991
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98015
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71511
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73899
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97954
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71674
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97934
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73885
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71581
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73819
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98020
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71603
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98068
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73669
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71631
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98095
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73739
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71578
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98054
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73920
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71484
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98032
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73689
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71560
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73862
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97868
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71698
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 74086
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98081
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71700
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73661
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98105
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71629
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73893
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97899
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71532
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73713
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98047
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71643
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73782
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97961
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71582
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73719
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97835
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71620
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73876
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97861
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71646
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73897
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97910
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71641
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97799
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73917
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71529
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97919
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73751
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71546
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97821
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73820
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71546
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97729
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73797
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71632
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97734
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73860
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71512
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97753
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73815
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71574
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97820
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73764
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71614
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97789
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73697
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71645
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97755
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73826
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71551
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73890
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97713
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71622
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73879
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97740
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71594
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73876
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97785
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71653
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73828
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97813
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71611
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73950
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97921
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71555
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73844
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97762
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71623
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73825
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97916
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71681
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73753
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97828
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71542
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73860
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97747
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71576
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73885
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97682
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71646
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73840
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97789
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71691
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73793
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97831
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71605
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73815
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97554
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71575
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73876
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97546
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71554
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73771
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97867
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71508
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97662
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73821
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71696
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73784
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97824
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71636
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73882
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97742
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71529
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73644
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97765
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71679
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73991
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97740
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71664
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73755
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97792
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71612
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73784
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97875
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71560
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97678
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73873
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71634
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73854
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97862
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71460
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73882
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97748
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71681
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73876
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97901
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71633
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73874
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97888
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71624
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73693
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97814
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71540
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73611
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97753
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71619
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73805
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97825
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71681
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73778
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97837
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71670
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73861
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97781
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71538
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73794
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97877
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71719
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73844
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97923
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71586
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73785
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97802
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71614
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73857
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97900
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71675
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73841
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97737
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71691
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73781
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97833
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71573
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73777
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97981
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71599
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73699
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97939
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71587
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73786
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97944
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71573
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73833
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98003
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71635
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73764
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98013
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71684
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73703
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97944
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71519
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73778
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98023
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71561
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73756
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98055
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71528
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73743
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97972
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71621
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73872
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98080
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71599
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73859
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98053
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71715
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73875
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98106
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71633
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73788
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98057
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71678
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73835
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98011
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71691
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73792
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98135
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71544
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73770
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97920
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71564
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73807
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98045
+INFO:     127.0.0.1:40802 - "GET / HTTP/1.1" 404 Not Found
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71728
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73826
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97841
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71599
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73780
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97916
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71638
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73850
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97814
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71553
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73716
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98098
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71491
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73639
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98028
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71467
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73809
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97892
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71665
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73738
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97976
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71533
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73796
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97867
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71631
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73660
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97764
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71524
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73625
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97918
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71527
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73761
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97694
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71674
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73739
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97710
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71636
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73855
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97730
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71641
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73760
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97872
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71553
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73809
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97614
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71408
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73719
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97574
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71479
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73727
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97952
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71646
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73790
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97870
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71667
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73876
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97859
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71521
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73869
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97786
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71614
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97782
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73814
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71531
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97800
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73690
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71571
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73790
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97896
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71621
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73849
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97756
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71615
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73747
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97741
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71661
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73859
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97702
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71601
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73815
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97684
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71436
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97598
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73834
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71511
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73826
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97702
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71620
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73740
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97652
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71616
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73851
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97668
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71596
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73750
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97833
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71575
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97859
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73923
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71660
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97547
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73754
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71595
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73836
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97883
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71495
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73785
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97736
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71682
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73804
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97811
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71583
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73784
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97791
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71539
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73703
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97681
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71554
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73823
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97745
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71507
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73848
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97800
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71701
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73868
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97855
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71699
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73891
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97772
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71479
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73825
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97773
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71540
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73754
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97710
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71627
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97848
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73733
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71517
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97784
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73772
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71463
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97824
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73841
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71763
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73814
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97902
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71524
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73856
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97875
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71574
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73795
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97747
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71627
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73941
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 98096
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71528
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73920
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97888
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71518
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73712
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97761
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71650
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_left ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 73818
+
+[DORA-DEBUG] === 收到输入事件: camera_ceiling ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 97927
+
+[DORA-DEBUG] === 收到输入事件: camera_wrist_right ===
+[DORA-DEBUG] 进入【场景 1】: 检测到已经是 jpeg 编码数据
+[DORA-DEBUG] 【场景 1】成功存入字节流，长度: 71578
+

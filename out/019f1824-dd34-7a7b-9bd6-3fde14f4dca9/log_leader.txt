@@ -1,0 +1,2 @@
+>> gravity_comp mode: joints=[2, 4] gain=0.3
+{"timestamp":"2026-06-30T10:48:20.440742Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}

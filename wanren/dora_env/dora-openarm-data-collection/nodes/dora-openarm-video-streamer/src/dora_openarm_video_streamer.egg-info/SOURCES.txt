@@ -1,0 +1,9 @@
+pyproject.toml
+src/dora_openarm_video_streamer/__init__.py
+src/dora_openarm_video_streamer/main.py
+src/dora_openarm_video_streamer.egg-info/PKG-INFO
+src/dora_openarm_video_streamer.egg-info/SOURCES.txt
+src/dora_openarm_video_streamer.egg-info/dependency_links.txt
+src/dora_openarm_video_streamer.egg-info/entry_points.txt
+src/dora_openarm_video_streamer.egg-info/requires.txt
+src/dora_openarm_video_streamer.egg-info/top_level.txt

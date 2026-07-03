@@ -1,0 +1,3 @@
+Opened camera at index /dev/v4l/by-id/usb-Orbbec_R__Orbbec_Gemini_335Lg_CPBDB53000FB-video-index0
+{"timestamp":"2026-06-30T09:53:31.396908Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+{"timestamp":"2026-06-30T09:53:53.930270Z","level":"WARN","fields":{"message":"finished_drop_tokens channel closed while still waiting for drop tokens; closing 1 shared memory regions that might not yet been mapped."},"target":"dora_node_api::node"}

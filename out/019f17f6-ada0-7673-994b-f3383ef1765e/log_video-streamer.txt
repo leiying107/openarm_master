@@ -1,0 +1,12 @@
+[Video Streamer] Starting Uvicorn on http://127.0.0.1:8001
+INFO:     Started server process [26077]
+[Video Streamer] Dora listener thread started.
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('127.0.0.1', 8001): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+{"timestamp":"2026-06-30T09:57:53.554149Z","level":"WARN","fields":{"message":"timeout while waiting for event stream thread"},"target":"dora_node_api::event_stream::thread"}
+{"timestamp":"2026-06-30T09:57:53.555195Z","level":"WARN","fields":{"message":"timeout: node finished, but token DropToken(019f17f6-b6f5-7c68-9c5f-d0fa570aeafc) was still not dropped after 1s -> ignoring it"},"target":"dora_node_api::event_stream::thread"}
+{"timestamp":"2026-06-30T09:57:53.655341Z","level":"WARN","fields":{"message":"timeout: node finished, but token DropToken(019f17f6-b6f9-7f24-8c12-cd9d6f197b7e) was still not dropped after 1s -> ignoring it"},"target":"dora_node_api::event_stream::thread"}
+{"timestamp":"2026-06-30T09:57:53.755488Z","level":"WARN","fields":{"message":"timeout: node finished, but token DropToken(019f17f6-b707-700b-93cc-98700529e906) was still not dropped after 1s -> ignoring it"},"target":"dora_node_api::event_stream::thread"}

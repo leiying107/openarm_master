@@ -1,0 +1,31 @@
+# Copyright 2026 Enactic, Inc.
+# (License header 省略)
+
+[project]
+name = "dora-openarm-video-streamer"
+version = "1.0.0"
+authors = [{ name = "Enactic, Inc." }]
+description = "Video streaming node for OpenArm UI"
+license = { text = "Apache-2.0" }
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+  "dora-rs >= 0.3.9",
+  "fastapi[standard]",
+  "uvicorn",
+  "opencv-python",
+  "numpy",
+  "pyarrow"
+]
+
+[project.scripts]
+# 这里的配置会在 dora build 时生成全局命令
+dora-openarm-video-streamer = "dora_openarm_video_streamer.main:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

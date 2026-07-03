@@ -1,0 +1,8 @@
+[Video Streamer] Starting Uvicorn on http://127.0.0.1:8001
+INFO:     Started server process [30690]
+INFO:     Waiting for application startup.
+[Video Streamer] Dora listener thread started.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:38278 - "GET / HTTP/1.1" 404 Not Found
+[Video Streamer] Received STOP signal.

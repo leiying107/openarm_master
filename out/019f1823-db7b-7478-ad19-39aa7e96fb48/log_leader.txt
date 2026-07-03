@@ -1,0 +1,1 @@
+>> gravity_comp mode: joints=[2, 4] gain=0.3

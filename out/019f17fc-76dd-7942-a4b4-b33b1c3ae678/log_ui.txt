@@ -1,0 +1,18 @@
+{"timestamp":"2026-06-30T10:04:11.842368Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+INFO:     Started server process [28236]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:39726 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39726 - "GET /events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39732 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50522 - "POST /start HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:50522 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50522 - "GET /events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50536 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50544 - "POST /cancel HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:50544 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50544 - "GET /events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50554 - "GET /stats HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for connections to close. (CTRL+C to force quit)

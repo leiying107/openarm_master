@@ -63,4 +63,5 @@ echo " 点 [Start] 开始本 episode → 拖主臂(slot1)操作 → [Success]/[F
 echo " 可反复 Start 录多个 episode(同目录累积)。Ctrl-C 彻底停止。"
 echo " 数据集: $DATASETS_ROOT/$NAME"
 echo "=========================================================="
-dora run /tmp/dataflow-record-local.yaml
+# dora run /tmp/dataflow-record-local.yaml
+dora run /ros2_ws_dxq/dataflow-record-local.yaml

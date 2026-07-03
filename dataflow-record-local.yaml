@@ -18,7 +18,7 @@
 
 nodes:
   - id: leader
-    build: pip install -e /ros2_ws/wanren/dora_env/dora-openarm-data-collection/nodes/dora-openarm-leader
+    build: pip install -e /ros2_ws_dxq/wanren/dora_env/dora-openarm-data-collection/nodes/dora-openarm-leader
     path: dora-openarm-leader
     # 主臂=slot1, 双臂。mode=gravity_comp: 低力矩重力补偿(肩J2+肘J4), 纯前馈不回零。
     # 调增益改 --gravity-gain; 换回零力矩把 --mode 改 zero_torque; 扩关节加 --gravity-joints 1,2,3,4,5,6,7
@@ -31,7 +31,7 @@ nodes:
       - position_right
 
   - id: follower
-    build: pip install -e /ros2_ws/wanren/dora_env/dora-openarm-data-collection/nodes/dora-openarm-follower
+    build: pip install -e /ros2_ws_dxq/wanren/dora_env/dora-openarm-data-collection/nodes/dora-openarm-follower
     path: dora-openarm-follower
     args: "--left-can-interface can_slot2_ch0 --right-can-interface can_slot2_ch1"   # 从臂=slot2, 双臂
     inputs:
@@ -90,10 +90,10 @@ nodes:
       - image
 
   - id: ui
-    build: pip install -e /ros2_ws/wanren/dora_env/dora-openarm-data-collection/nodes/dora-openarm-data-collection-ui
+    build: pip install -e /ros2_ws_dxq/wanren/dora_env/dora-openarm-data-collection/nodes/dora-openarm-data-collection-ui
     path: dora-openarm-data-collection-ui
     env:
-      METADATA_FILE: "/ros2_ws/wanren/dora_env/teleop/metadata-record.yaml"
+      METADATA_FILE: "/ros2_ws_dxq/wanren/dora_env/teleop/metadata-record.yaml"
       AUTO_OPEN: "false"
     inputs:
       tick: dora/timer/secs/1
@@ -103,13 +103,24 @@ nodes:
     outputs:
       - command
 
+  - id: video-streamer
+    # 注意这里假定你将节点文件夹命名为 dora-openarm-video-streamer，并放到了 nodes/ 下
+    build: pip install -e /ros2_ws_dxq/wanren/dora_env/dora-openarm-data-collection/nodes/dora-openarm-video-streamer
+    path: dora-openarm-video-streamer
+    inputs:
+      # 这里的映射必须和 ui 节点保持一致，这样推流接口名才能对齐前端 HTML 的 <img src="...">
+      camera_ceiling: camera-head/image
+      camera_wrist_left: camera-wrist-left/image
+      camera_wrist_right: camera-wrist-right/image
+    outputs: []
+
   - id: recorder
-    build: pip install -e /ros2_ws/wanren/dora_env/dora-openarm-data-collection/nodes/dora-openarm-dataset-recorder
+    build: pip install -e /ros2_ws_dxq/wanren/dora_env/dora-openarm-data-collection/nodes/dora-openarm-dataset-recorder
     path: dora-openarm-dataset-recorder
     env:
-      DIRECTORY: "/ros2_ws_dxq/wanren/dora_env/datasets"           # run_record.sh 替换
+      DIRECTORY: "/ros2_ws_dxq_dxq/wanren/dora_env/datasets"           # run_record.sh 替换
       NAME: "data03"                 # run_record.sh 替换为时间戳
-      METADATA_FILE: "/ros2_ws/wanren/dora_env/teleop/metadata-record.yaml"
+      METADATA_FILE: "/ros2_ws_dxq/wanren/dora_env/teleop/metadata-record.yaml"
       OPERATION_TYPE: "teleop"
     inputs:
       command: ui/command

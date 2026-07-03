@@ -1,0 +1,2 @@
+{"timestamp":"2026-06-30T10:02:40.006619Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+{"timestamp":"2026-06-30T10:03:06.254035Z","level":"WARN","fields":{"message":"timeout: node finished, but token DropToken(019f17fb-635a-7cff-9b4d-520c724bdbd6) was still not dropped after 1s -> ignoring it"},"target":"dora_node_api::event_stream::thread"}

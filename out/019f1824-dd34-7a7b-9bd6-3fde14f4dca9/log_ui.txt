@@ -1,0 +1,14 @@
+{"timestamp":"2026-06-30T10:48:20.440657Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+INFO:     Started server process [38840]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44510 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44510 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44526 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52660 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52660 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [38840]
