@@ -116,7 +116,7 @@ def main():
     parser.add_argument(
         "--gravity-gain",
         type=float,
-        default=float(os.getenv("LEADER_GRAVITY_GAIN", "0.7")),
+        default=float(os.getenv("LEADER_GRAVITY_GAIN", "0.8")),
         help="Gain on the gravity torque in gravity_comp mode (env: "
         "LEADER_GRAVITY_GAIN). <1.0 = partial/low-torque (stable).",
     )
@@ -136,8 +136,14 @@ def main():
     gravity_mask = set()
     compensator = None
     if args.mode == "gravity_comp":
-        from .gravity import GravityCompensator
+        #from .gravity import GravityCompensator
+        # from .gravity_v1 import GravityCompensatorV1 as GravityCompensator
+        # from dora_openarm_leader.gravity_kdl import GravityCompensator  # v2.0 URDF
+        # from dora_openarm_leader.gravity_v1_kdl import GravityCompensator  # v1.0 URDF, C++-style
+        # 改用 v1.0 版本
+        from dora_openarm_leader.gravity_v1_simple import GravityCompensator
 
+        print("Using v1.0 gravity compensation (C++-style, no offset subtraction)")
         gravity_mask = {int(j) - 1 for j in args.gravity_joints.split(",") if j.strip()}
         compensator = GravityCompensator()
         print(
